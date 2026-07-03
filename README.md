@@ -183,6 +183,7 @@
 *   [Digg Digg:](https://wordpress.org/plugins/digg-digg/installation/) Your all in one share buttons plugin.
 *   [Disqus:](https://disqus.com/) Build a community of active readers & commenters.
 *   [App Review Monitor:](https://launchkit.io/reviews) App reviews delivered to Slack and your inbox.
+*   [GetAppNiche App Revenue Checker:](https://getappniche.com/tools/app-revenue-checker) Free iOS App Store revenue checker for estimating app revenue and market demand.
 *   [Presskit Generator:](http://presskitgenerator.com/) Generate a Press Kit for your iOS App for free.
 *   [Free Survey Creator:](http://www.freesurveycreator.com/) Create a survey. Get user feedback for free.
 
