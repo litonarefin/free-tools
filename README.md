@@ -1,5 +1,6 @@
 # 400+ Free Tools and Resources for Entrepreneurs and Startups 
 400+ Tools and Resources needs for Entrepreneurs and Startups
+*   [Toolz.dev:](http://toolz.dev) 350+ Free Online Tools like Word Counter, Tiktok Downloader etc
 *   [HTML5 UP:](http://html5up.net/) Responsive HTML5 and CSS3 site templates.
 *   [Bootswatch:](https://bootswatch.com/) Free themes for Bootstrap.
 *   [Templated:](http://templated.co/) A collection of 845 free CSS & HTML5 site templates.
