@@ -494,5 +494,6 @@
 *   [App vs. Website:](http://howmuchtomakeanapp.com/build-a-website-vs-app/) Should you build an app or website?
 *   [Pitcherific:](http://pitcherific.com/) Pitcherific helps you create, train, and improve your pitch.
 *   [Startup Equity Calculator:](http://startupequity.io/) Figure out how much equity to grant new hires in seconds.  
+* [Feedvote](https://feedvote.app) - Free customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 Maintainted and by [Jewel Theme](https://jeweltheme.com) and [Master Addons for Elementor](https://master-addons.com)
