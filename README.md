@@ -494,5 +494,6 @@
 *   [App vs. Website:](http://howmuchtomakeanapp.com/build-a-website-vs-app/) Should you build an app or website?
 *   [Pitcherific:](http://pitcherific.com/) Pitcherific helps you create, train, and improve your pitch.
 *   [Startup Equity Calculator:](http://startupequity.io/) Figure out how much equity to grant new hires in seconds.  
+* [SponsorRadar Aircheck](https://www.sponsorradar.io/tools/aircheck) - Free no-signup podcast proof-of-read verifier and sponsorship CPM/ROI benchmark tool.
 
 Maintainted and by [Jewel Theme](https://jeweltheme.com) and [Master Addons for Elementor](https://master-addons.com)
